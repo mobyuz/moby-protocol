@@ -14,7 +14,7 @@ generate = ["dep:serde_json", "dep:ts-rs"]
 
 [dependencies]
 cobs = { version = "=0.5.1", default-features = false }
-crc32fast = "=1.5.3"
+crc32fast = "=1.5.6"
 hmac = { version = "=0.13.0", default-features = false }
 schemars = "=1.2.3"
 serde = { version = "=1.0.229", features = ["derive"] }
